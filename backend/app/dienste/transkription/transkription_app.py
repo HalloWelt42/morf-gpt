@@ -67,7 +67,7 @@ class TranskriptionApp:
         self,
         kellerwolke_url: str,
         schluessel: str,
-        app: str = "Transkription",
+        app: str = "Vertonung",
         ca: str = "",
         wortzeiten_behalten: bool = True,
         verbindungs_zeitgrenze_s: float = 20.0,

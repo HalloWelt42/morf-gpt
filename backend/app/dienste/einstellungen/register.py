@@ -292,17 +292,17 @@ DEFINITIONEN: tuple[Definition, ...] = (
     Definition(
         "transkription.kellerwolke_url",
         "Adresse der Kellerwolke",
-        "Über sie geht die Transkription an die App Transkription (Dienstweg im Verbund).",
+        "Über sie geht die Transkription an die App Vertonung (Dienstweg im Verbund).",
         "text",
         _umgebung.kellerwolke_url,  # Vorgabe aus MORF_KELLERWOLKE_URL (.env)
         "transkription",
     ),
     Definition(
         "transkription.app",
-        "Name der App Transkription",
-        "So heißt der Zugang der App Transkription in der Kellerwolke.",
+        "Name der App für Transkripte",
+        "So heißt der Zugang der App Vertonung in der Kellerwolke, sie transkribiert.",
         "text",
-        "Transkription",
+        "Vertonung",
         "transkription",
     ),
     Definition(

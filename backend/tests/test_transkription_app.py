@@ -73,7 +73,7 @@ def _engine(kw: Kellerwolke, schluessel: str = "kw_app_morf") -> TranskriptionAp
 async def test_dienstweg_bis_zum_transkript(audio: Path):
     kw = Kellerwolke(runden=2)
     erg = await _engine(kw).transkribiere(audio, "german", 60)
-    assert kw.weitergegeben == {"app": "Transkription", "aktion": "transkribieren", "knoten_id": "h1", "optionen": {"sprache": "de"}}
+    assert kw.weitergegeben == {"app": "Vertonung", "aktion": "transkribieren", "knoten_id": "h1", "optionen": {"sprache": "de"}}
     assert erg.text == "Guten Tag." and erg.sprache == "de" and erg.engine == "transkription"
     assert [(s.start, s.end, s.text) for s in erg.segmente] == [(0.0, 1.5, "Guten Tag.")]
     assert [(w.wort, w.end) for w in erg.segmente[0].woerter] == [("Guten", 0.6), ("Tag.", 1.5)]
